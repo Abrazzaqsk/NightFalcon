@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import shared.session
 import argparse
 from collections.abc import Callable, Mapping, Sequence
 import json

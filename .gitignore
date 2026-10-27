@@ -20,3 +20,5 @@ state.json
 
 # Cursor integrations may persist local session memory during live invocations.
 .terragraph/
+config.bat
+node_modules
